@@ -4,13 +4,13 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Souvik Karmakar | Senior Android & AI Systems Engineer</title>
+  <title>Souvik Karmakar | Digital Project Manager &amp; Application Developer</title>
   <meta name="description"
-    content="Portfolio of Souvik Karmakar — Senior Native Android & Generative AI Systems Engineer. Featuring PyaarAI, Redacted Noir Detective, SouvikEQ Audio DSP, and Parchhai Street Chronicle Engine.">
+    content="Portfolio of Souvik Karmakar, a digital project manager and application developer building Android apps and practical web projects.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
-    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&display=swap"
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&display=swap"
     rel="stylesheet">
   <style>
     /* ==========================================================================
@@ -53,19 +53,19 @@
       --parchhai-bg: #fffbeb;
       --parchhai-border: #fde68a;
 
-      --font-display: 'Outfit', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-display: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
       --font-body: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
       --font-code: 'JetBrains Mono', monospace;
 
       --radius-sm: 8px;
       --radius-md: 14px;
-      --radius-lg: 20px;
-      --radius-xl: 28px;
+      --radius-lg: 16px;
+      --radius-xl: 22px;
       --radius-full: 9999px;
 
       --shadow-subtle: 0 1px 3px rgba(0, 0, 0, 0.04), 0 1px 2px rgba(0, 0, 0, 0.02);
-      --shadow-card: 0 4px 20px -2px rgba(15, 23, 42, 0.05), 0 2px 6px -1px rgba(15, 23, 42, 0.03);
-      --shadow-hover: 0 20px 35px -4px rgba(15, 23, 42, 0.08), 0 4px 12px -2px rgba(15, 23, 42, 0.04);
+      --shadow-card: 0 2px 8px rgba(15, 23, 42, 0.04);
+      --shadow-hover: 0 8px 20px rgba(15, 23, 42, 0.08);
       --shadow-modal: 0 25px 50px -12px rgba(15, 23, 42, 0.25);
 
       --transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
@@ -92,17 +92,6 @@
       color: var(--text-main);
       -webkit-font-smoothing: antialiased;
       overflow-x: hidden;
-    }
-
-    /* Minimalist Grid Pattern Background */
-    .bg-grid-pattern {
-      position: fixed;
-      inset: 0;
-      pointer-events: none;
-      z-index: 0;
-      background-image: radial-gradient(#e2e8f0 1px, transparent 1px);
-      background-size: 28px 28px;
-      opacity: 0.55;
     }
 
     .container {
@@ -135,76 +124,10 @@
       text-decoration: none;
     }
 
-    /* Badges & Tags */
-    .badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.45rem;
-      font-family: var(--font-code);
-      font-size: 0.76rem;
+    .modal-app-tag {
+      font-size: 0.78rem;
       font-weight: 600;
-      padding: 0.35rem 0.88rem;
-      border-radius: var(--radius-full);
-      background: linear-gradient(135deg, 
-        rgba(255, 255, 255, 0.95) 0%, 
-        rgba(241, 245, 249, 0.55) 45%, 
-        rgba(255, 255, 255, 0.88) 100%
-      );
-      backdrop-filter: blur(16px) saturate(200%);
-      -webkit-backdrop-filter: blur(16px) saturate(200%);
-      border: 1.5px solid rgba(203, 213, 225, 0.85);
-      color: var(--text-main);
-      letter-spacing: 0.02em;
-      box-shadow: 
-        0 4px 14px -1px rgba(15, 23, 42, 0.08),
-        0 1px 3px rgba(15, 23, 42, 0.04),
-        inset 0 1.5px 1px 0 #ffffff,
-        inset 0 -1.5px 2px 0 rgba(148, 163, 184, 0.15),
-        inset 0 0 10px rgba(255, 255, 255, 0.85);
-      transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
-    }
-
-    .badge:hover {
-      background: linear-gradient(135deg, #ffffff 0%, rgba(248, 250, 252, 0.75) 50%, #ffffff 100%);
-      border-color: #94a3b8;
-      transform: translateY(-2px);
-      box-shadow: 
-        0 8px 20px -2px rgba(15, 23, 42, 0.14),
-        inset 0 2px 1.5px 0 #ffffff,
-        inset 0 0 14px rgba(255, 255, 255, 1);
-    }
-
-    .badge-primary {
-      background: linear-gradient(135deg, 
-        rgba(255, 255, 255, 0.95) 0%, 
-        rgba(241, 245, 249, 0.6) 45%, 
-        rgba(226, 232, 240, 0.85) 100%
-      );
-      color: var(--text-main);
-      border-color: rgba(203, 213, 225, 0.9);
-    }
-
-    .badge-status {
-      background: linear-gradient(135deg, 
-        rgba(255, 255, 255, 0.95) 0%, 
-        rgba(209, 250, 229, 0.6) 45%, 
-        rgba(236, 253, 245, 0.92) 100%
-      );
-      color: #065f46;
-      border: 1.5px solid rgba(110, 231, 183, 0.9);
-      box-shadow: 
-        0 4px 14px -1px rgba(16, 185, 129, 0.16),
-        inset 0 1.5px 1px 0 #ffffff,
-        inset 0 -1px 2px 0 rgba(16, 185, 129, 0.12),
-        inset 0 0 8px rgba(255, 255, 255, 0.85);
-    }
-
-    .status-dot {
-      width: 7px;
-      height: 7px;
-      border-radius: 50%;
-      background: #10b981;
-      box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.2);
+      color: var(--text-muted);
     }
 
     /* Buttons */
@@ -285,7 +208,7 @@
       align-items: center;
       gap: 0.65rem;
       font-family: var(--font-display);
-      font-weight: 800;
+      font-weight: 700;
       font-size: 1.15rem;
       letter-spacing: -0.02em;
     }
@@ -326,46 +249,42 @@
        3. DEVELOPER PROFILE HERO SECTION (POLISHED EDITORIAL SIDE-BY-SIDE)
        ========================================================================== */
     .hero-section {
-      padding: 3.5rem 0 4rem;
+      padding: 2.5rem 0 3rem;
     }
 
     .hero-card {
-      background: 
-        radial-gradient(circle at 18% 25%, rgba(219, 234, 254, 0.5) 0%, transparent 45%),
-        radial-gradient(circle at 82% 75%, rgba(243, 232, 255, 0.5) 0%, transparent 45%),
-        radial-gradient(circle at 50% 10%, rgba(209, 250, 229, 0.4) 0%, transparent 40%),
-        #ffffff;
+      background: linear-gradient(110deg, #fffaf4 0%, #ffffff 52%, #f5f8f6 100%);
       border: 1px solid var(--border-light);
       border-radius: var(--radius-xl);
-      padding: 3rem 2.85rem;
+      padding: 2.5rem;
       box-shadow: var(--shadow-card);
       position: relative;
     }
 
     .hero-avatar-center {
       display: flex;
-      justify-content: center;
-      margin-bottom: 2.75rem;
+      justify-content: flex-start;
+      margin-bottom: 1.4rem;
     }
 
     .avatar-wrapper {
       position: relative;
-      width: 200px;
-      height: 200px;
-      margin: 0 auto;
+      width: 112px;
+      height: 112px;
+      margin: 0;
     }
 
     .avatar-inner {
       width: 100%;
       height: 100%;
       border-radius: 50%;
-      background: #f8fafc;
-      border: 3.5px solid var(--border-light);
+      background: #ffffff;
+      border: 2px solid #d7b58b;
       overflow: hidden;
       display: flex;
       align-items: center;
       justify-content: center;
-      box-shadow: 0 12px 28px -6px rgba(15, 23, 42, 0.12), 0 4px 10px -2px rgba(15, 23, 42, 0.05);
+      box-shadow: 0 0 0 4px rgba(248, 238, 223, 0.9), var(--shadow-subtle);
     }
 
     .avatar-img {
@@ -381,43 +300,12 @@
       transform: scale(1.06);
     }
 
-    .avatar-badge {
-      position: absolute;
-      bottom: -7px;
-      left: 50%;
-      transform: translateX(-50%);
-      background: linear-gradient(135deg, 
-        rgba(255, 255, 255, 0.96) 0%, 
-        rgba(209, 250, 229, 0.65) 45%, 
-        rgba(236, 253, 245, 0.92) 100%
-      );
-      backdrop-filter: blur(16px) saturate(200%);
-      -webkit-backdrop-filter: blur(16px) saturate(200%);
-      border: 1.5px solid rgba(52, 211, 153, 0.85);
-      border-radius: var(--radius-full);
-      padding: 0.32rem 0.9rem;
-      display: flex;
-      align-items: center;
-      gap: 0.42rem;
-      font-size: 0.72rem;
-      font-weight: 700;
-      color: #065f46;
-      box-shadow: 
-        0 6px 18px -2px rgba(16, 185, 129, 0.22),
-        0 1px 3px rgba(0, 0, 0, 0.05),
-        inset 0 1.5px 1px 0 #ffffff,
-        inset 0 -1.5px 2px 0 rgba(16, 185, 129, 0.15),
-        inset 0 0 10px rgba(255, 255, 255, 0.9);
-      white-space: nowrap;
-      transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
-    }
-
     /* Side-by-Side Split: Left = Bio, Right = Focus */
     .hero-side-by-side {
       display: grid;
       grid-template-columns: 1fr 1.08fr;
       gap: 3rem;
-      align-items: start;
+      align-items: center;
     }
 
     .hero-main-col {
@@ -426,105 +314,17 @@
     }
 
     .hero-meta-strip {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 0.55rem;
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: #8a5a36;
+      letter-spacing: 0;
       margin-bottom: 0.85rem;
-    }
-
-    .meta-pill {
-      font-size: 0.74rem;
-      font-weight: 700;
-      padding: 0.32rem 0.88rem;
-      border-radius: var(--radius-full);
-      border: 1.5px solid rgba(203, 213, 225, 0.85);
-      background: linear-gradient(135deg, 
-        rgba(255, 255, 255, 0.95) 0%, 
-        rgba(241, 245, 249, 0.55) 45%, 
-        rgba(255, 255, 255, 0.88) 100%
-      );
-      backdrop-filter: blur(16px) saturate(200%);
-      -webkit-backdrop-filter: blur(16px) saturate(200%);
-      color: #0f172a;
-      display: inline-flex;
-      align-items: center;
-      gap: 0.38rem;
-      box-shadow: 
-        0 4px 14px -1px rgba(15, 23, 42, 0.08),
-        0 1px 3px rgba(15, 23, 42, 0.04),
-        inset 0 1.5px 1px 0 #ffffff,
-        inset 0 -1.5px 2px 0 rgba(148, 163, 184, 0.15),
-        inset 0 0 10px rgba(255, 255, 255, 0.85);
-      transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
-    }
-
-    .meta-pill:hover {
-      background: linear-gradient(135deg, #ffffff 0%, rgba(248, 250, 252, 0.75) 50%, #ffffff 100%);
-      border-color: #94a3b8;
-      transform: translateY(-2px);
-      box-shadow: 
-        0 8px 20px -2px rgba(15, 23, 42, 0.14),
-        inset 0 2px 1.5px 0 #ffffff,
-        inset 0 0 14px rgba(255, 255, 255, 1);
-    }
-
-    .meta-pill.primary {
-      background: linear-gradient(135deg, 
-        rgba(255, 255, 255, 0.92) 0%, 
-        rgba(219, 234, 254, 0.55) 45%, 
-        rgba(239, 246, 255, 0.88) 100%
-      );
-      color: #1d4ed8;
-      border: 1.5px solid rgba(147, 197, 253, 0.9);
-      box-shadow: 
-        0 4px 14px -1px rgba(37, 99, 235, 0.18),
-        0 1px 3px rgba(15, 23, 42, 0.04),
-        inset 0 1.5px 1px 0 #ffffff,
-        inset 0 -1.5px 2px 0 rgba(37, 99, 235, 0.12),
-        inset 0 0 10px rgba(255, 255, 255, 0.85);
-    }
-
-    .meta-pill.primary:hover {
-      background: linear-gradient(135deg, #ffffff 0%, rgba(219, 234, 254, 0.75) 50%, #eff6ff 100%);
-      border-color: #60a5fa;
-      transform: translateY(-2px);
-      box-shadow: 
-        0 8px 22px -2px rgba(37, 99, 235, 0.25),
-        inset 0 2px 1.5px 0 #ffffff,
-        inset 0 0 14px rgba(255, 255, 255, 1);
-    }
-
-    .meta-pill.secondary {
-      background: linear-gradient(135deg, 
-        rgba(255, 255, 255, 0.92) 0%, 
-        rgba(233, 213, 255, 0.55) 45%, 
-        rgba(245, 243, 255, 0.88) 100%
-      );
-      color: #6d28d9;
-      border: 1.5px solid rgba(196, 181, 253, 0.9);
-      box-shadow: 
-        0 4px 14px -1px rgba(109, 40, 217, 0.18),
-        0 1px 3px rgba(15, 23, 42, 0.04),
-        inset 0 1.5px 1px 0 #ffffff,
-        inset 0 -1.5px 2px 0 rgba(109, 40, 217, 0.12),
-        inset 0 0 10px rgba(255, 255, 255, 0.85);
-    }
-
-    .meta-pill.secondary:hover {
-      background: linear-gradient(135deg, #ffffff 0%, rgba(233, 213, 255, 0.75) 50%, #f5f3ff 100%);
-      border-color: #a78bfa;
-      transform: translateY(-2px);
-      box-shadow: 
-        0 8px 22px -2px rgba(109, 40, 217, 0.25),
-        inset 0 2px 1.5px 0 #ffffff,
-        inset 0 0 14px rgba(255, 255, 255, 1);
     }
 
     .hero-name {
       font-family: var(--font-display);
       font-size: clamp(2rem, 2.7vw, 2.55rem);
-      font-weight: 800;
+      font-weight: 700;
       letter-spacing: -0.03em;
       color: #0f172a;
       line-height: 1.15;
@@ -534,9 +334,11 @@
     .hero-tagline {
       font-size: 0.98rem;
       font-weight: 600;
-      color: #2563eb;
+      color: #335b52;
       line-height: 1.45;
       margin-bottom: 0.85rem;
+      padding-left: 0.75rem;
+      border-left: 3px solid #d48b52;
     }
 
     .hero-bio {
@@ -565,55 +367,23 @@
     }
 
     .focus-section-title {
-      font-size: 0.75rem;
+      font-size: 0.88rem;
       font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      color: var(--text-faint);
-    }
-
-    .focus-status-badge {
-      font-size: 0.68rem;
-      font-weight: 700;
-      color: #065f46;
-      background: linear-gradient(135deg, 
-        rgba(255, 255, 255, 0.95) 0%, 
-        rgba(209, 250, 229, 0.6) 45%, 
-        rgba(236, 253, 245, 0.92) 100%
-      );
-      backdrop-filter: blur(14px) saturate(190%);
-      -webkit-backdrop-filter: blur(14px) saturate(190%);
-      border: 1.5px solid rgba(110, 231, 183, 0.9);
-      padding: 0.24rem 0.72rem;
-      border-radius: var(--radius-full);
-      box-shadow: 
-        0 4px 12px -1px rgba(16, 185, 129, 0.16),
-        inset 0 1.5px 1px 0 #ffffff,
-        inset 0 -1px 2px 0 rgba(16, 185, 129, 0.12),
-        inset 0 0 8px rgba(255, 255, 255, 0.85);
+      color: #335b52;
     }
 
     .focus-grid {
       display: grid;
       grid-template-columns: repeat(2, 1fr);
-      gap: 0.75rem;
+      gap: 1rem 1.5rem;
     }
 
     .focus-card {
-      background: var(--bg-subtle);
-      border: 1px solid var(--border-light);
-      border-radius: var(--radius-md);
-      padding: 0.95rem 1rem;
+      background: transparent;
+      border-top: 1px solid #d7e2dc;
+      padding: 0.75rem 0 0;
       display: flex;
       flex-direction: column;
-      transition: var(--transition);
-    }
-
-    .focus-card:hover {
-      background: #ffffff;
-      border-color: #cbd5e1;
-      transform: translateY(-2px);
-      box-shadow: 0 4px 12px rgba(15, 23, 42, 0.05);
     }
 
     .focus-card-header {
@@ -630,23 +400,21 @@
     }
 
     .focus-title {
-      font-size: 0.86rem;
-      font-weight: 700;
+      font-size: 0.9rem;
+      font-weight: 600;
       color: var(--text-main);
       line-height: 1.25;
       margin: 0;
     }
 
     .focus-desc {
-      font-size: 0.78rem;
+      font-size: 0.82rem;
       color: #64748b;
       line-height: 1.48;
       margin: 0;
     }
 
-    /* ==========================================================================
-       4. SECTION HEADINGS & MINIMAL FILTER BAR
-       ========================================================================== */
+    /* Section headings */
     .section-header {
       text-align: center;
       margin-bottom: 2.75rem;
@@ -654,15 +422,10 @@
 
     .section-title {
       font-size: 2.35rem;
-      font-weight: 800;
+      font-weight: 700;
       letter-spacing: -0.03em;
       margin-bottom: 0.6rem;
       text-wrap: balance;
-    }
-
-    .no-break {
-      white-space: nowrap;
-      display: inline-block;
     }
 
     .section-desc {
@@ -672,129 +435,23 @@
       margin: 0 auto;
     }
 
-    /* ==========================================================================
-       4B. APP CATEGORY SEGREGATION & FILTER NAV
-       ========================================================================== */
-    .cat-nav-wrapper {
-      display: flex;
-      justify-content: center;
-      margin-bottom: 3.25rem;
-      position: relative;
-      z-index: 2;
-    }
-
-    .category-nav-bar {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 0.5rem;
-      padding: 0.35rem 0.5rem;
-      background: rgba(248, 250, 252, 0.95);
-      border: 1.5px solid var(--border-light);
-      border-radius: var(--radius-full);
-      box-shadow: 0 4px 18px -2px rgba(15, 23, 42, 0.05), inset 0 1.5px 1px #ffffff;
-      backdrop-filter: blur(14px);
-      -webkit-backdrop-filter: blur(14px);
-      flex-wrap: wrap;
-    }
-
-    .cat-nav-btn {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.55rem;
-      padding: 0.55rem 1.25rem;
-      font-family: var(--font-body);
-      font-size: 0.85rem;
-      font-weight: 600;
-      color: var(--text-muted);
-      background: transparent;
-      border: 1px solid transparent;
-      border-radius: var(--radius-full);
-      cursor: pointer;
-      transition: var(--transition);
-      text-decoration: none;
-      line-height: 1.35;
-      user-select: none;
-    }
-
-    .cat-nav-btn:hover {
-      color: var(--text-main);
-      background: rgba(255, 255, 255, 0.9);
-      border-color: rgba(203, 213, 225, 0.7);
-    }
-
-    .cat-nav-btn.active {
-      color: var(--text-main);
-      background: #ffffff;
-      border-color: rgba(203, 213, 225, 0.95);
-      box-shadow: 0 4px 14px -1px rgba(15, 23, 42, 0.09), inset 0 1.5px 1px #ffffff;
-    }
-
-    .cat-nav-dot {
-      width: 8px;
-      height: 8px;
-      border-radius: 50%;
-      flex-shrink: 0;
-    }
-
-    .cat-nav-dot.dot-ai {
-      background: #2563eb;
-      box-shadow: 0 0 0 2.5px rgba(37, 99, 235, 0.2);
-    }
-
-    .cat-nav-dot.dot-custom {
-      background: #059669;
-      box-shadow: 0 0 0 2.5px rgba(16, 185, 129, 0.2);
-    }
-
-    .cat-nav-count {
-      font-family: var(--font-code);
-      font-size: 0.72rem;
-      font-weight: 700;
-      padding: 0.15rem 0.52rem;
-      border-radius: var(--radius-full);
-      background: #f1f5f9;
-      color: var(--text-muted);
-      transition: var(--transition);
-    }
-
-    .cat-nav-btn.active .cat-nav-count {
-      background: #0f172a;
-      color: #ffffff;
-    }
-
     .category-group-wrap {
-      margin-bottom: 5.5rem;
-      transition: opacity 0.3s ease, transform 0.3s ease;
+      margin-bottom: 4.5rem;
     }
 
     .category-section-header {
-      margin-bottom: 2.25rem;
-      padding-bottom: 1.25rem;
-      border-bottom: 1.5px solid var(--border-light);
+      margin-bottom: 1.75rem;
+      padding-bottom: 1rem;
+      border-bottom: 1px solid var(--border-light);
       display: flex;
       flex-direction: column;
-      gap: 0.6rem;
-    }
-
-    .category-badge-row {
-      display: flex;
-      align-items: center;
-      gap: 0.75rem;
-      flex-wrap: wrap;
-    }
-
-    .category-badge-idx {
-      font-family: var(--font-code);
-      font-weight: 800;
-      color: var(--brand-accent);
-      margin-right: 0.25rem;
+      gap: 0.45rem;
     }
 
     .category-heading {
       font-size: clamp(1.65rem, 2.8vw, 2.2rem);
-      font-weight: 800;
-      letter-spacing: -0.025em;
+      font-weight: 700;
+      letter-spacing: -0.02em;
       color: var(--text-main);
       margin: 0;
       line-height: 1.2;
@@ -806,21 +463,6 @@
       max-width: 820px;
       line-height: 1.6;
       margin: 0;
-    }
-
-    /* Platform badge pill in card header */
-    .platform-badge-pill {
-      font-family: var(--font-code);
-      font-size: 0.72rem;
-      font-weight: 700;
-      padding: 0.22rem 0.65rem;
-      border-radius: var(--radius-full);
-      background: #eff6ff;
-      color: #1d4ed8;
-      border: 1px solid #bfdbfe;
-      display: inline-flex;
-      align-items: center;
-      gap: 0.35rem;
     }
 
     .custom-apps-stack {
@@ -1029,7 +671,7 @@
     .app-name {
       font-family: var(--font-display);
       font-size: clamp(1.45rem, 2.2vw, 1.8rem);
-      font-weight: 800;
+      font-weight: 700;
       line-height: 1.2;
       letter-spacing: -0.02em;
       color: var(--text-main);
@@ -1403,15 +1045,6 @@
         flex-direction: column;
         gap: 0.75rem;
       }
-      .category-nav-bar {
-        width: 100%;
-        border-radius: 16px;
-      }
-      .cat-nav-btn {
-        padding: 0.45rem 0.85rem;
-        font-size: 0.8rem;
-      }
-
       .screenshot-modal-layout {
         grid-template-columns: 1fr;
         gap: 1.5rem;
@@ -1997,7 +1630,7 @@
       }
 
       .hero-meta-strip {
-        justify-content: center;
+        text-align: center;
       }
 
       .hero-name {
@@ -2054,12 +1687,17 @@
 
     @media (max-width: 680px) {
       .avatar-wrapper {
-        width: 155px;
-        height: 155px;
+        width: 96px;
+        height: 96px;
       }
 
       .hero-meta-strip {
+        text-align: center;
+      }
+
+      .hero-avatar-center {
         justify-content: center;
+        margin-bottom: 1rem;
       }
 
       .focus-grid {
@@ -2217,8 +1855,8 @@
         border-radius: 16px;
       }
       .avatar-wrapper {
-        width: 130px;
-        height: 130px;
+        width: 84px;
+        height: 84px;
       }
       .hero-name {
         font-size: clamp(1.45rem, 9vw, 1.75rem);
@@ -2230,7 +1868,7 @@
         font-size: 0.79rem;
       }
       .hero-avatar-center {
-        margin-bottom: 1.75rem;
+        margin-bottom: 0.85rem;
       }
 
       /* Section titles */
@@ -2365,9 +2003,6 @@
 
 <body>
 
-  <!-- Subtle Minimal Background Grid -->
-  <div class="bg-grid-pattern" aria-hidden="true"></div>
-
   <!-- Main Content Wrap -->
   <div class="container">
 
@@ -2375,49 +2010,36 @@
     <section class="hero-section" id="profile">
       <article class="hero-card">
 
-        <!-- Centered Developer Portrait Header -->
-        <div class="hero-avatar-center">
-          <div class="avatar-wrapper">
-            <div class="avatar-inner">
-              <img src="Photo.jpg" alt="Souvik Karmakar" class="avatar-img">
-            </div>
-            <div class="avatar-badge">
-              <span class="status-dot"></span>
-              <span>OPEN TO WORK</span>
-            </div>
-          </div>
-        </div>
-
         <!-- Side-by-Side Content Columns -->
         <div class="hero-side-by-side">
 
           <!-- Left Column: Bio & Identity -->
           <div class="hero-main-col">
-            <div class="hero-meta-strip">
-              <span class="meta-pill primary">Digital Project Manager</span>
-              <span class="meta-pill secondary">AI & Application Developer</span>
-              <span class="meta-pill">Open-Source AI & Tools</span>
+            <div class="hero-avatar-center">
+              <div class="avatar-wrapper">
+                <div class="avatar-inner">
+                  <img src="Photo.jpg" alt="Souvik Karmakar" class="avatar-img">
+                </div>
+              </div>
             </div>
+
+            <p class="hero-meta-strip">Digital Project Manager · AI &amp; Application Developer</p>
 
             <h1 class="hero-name">Souvik Karmakar</h1>
 
             <div class="hero-tagline">
-              Turning ideas into practical digital solutions across AI-powered web development and Android applications.
+              I build useful web and Android software, combining product planning with hands-on development.
             </div>
 
             <p class="hero-bio">
-              I am an adaptable and forward-thinking <strong>Digital Project Manager and AI & Application
-                Developer</strong>. Combining hands-on technical execution with background in <strong>digital project
-                management, business development, and digital marketing</strong>, I bridge strategy with functional
-              software. I actively build and deploy AI-enhanced web workflows and native Android apps, fueled by a
-              genuine curiosity for open-source AI models, developer ecosystems, and community-driven innovation.
+              I work across digital project management and application development, taking ideas from early planning through to working software. My projects include native Android apps, AI-supported features, and web tools. Experience in business development and digital marketing helps me connect product decisions to practical user needs.
             </p>
           </div>
 
           <!-- Right Column: Active Focus & Technical Pursuits -->
           <div class="hero-focus-col">
             <div class="focus-header-row">
-              <span class="focus-section-title">Active Focus & Technical Pursuits</span>
+              <span class="focus-section-title">Current interests</span>
             </div>
             <div class="focus-grid">
               <div class="focus-card">
@@ -2425,8 +2047,7 @@
                   <span class="focus-icon">⚡</span>
                   <h4 class="focus-title">AI-Powered Web Development</h4>
                 </div>
-                <p class="focus-desc">Actively learning and executing modern web projects, focusing on practical tools,
-                  user experiences, and workflow automation.</p>
+                <p class="focus-desc">Building web tools that make everyday workflows simpler.</p>
               </div>
 
               <div class="focus-card">
@@ -2434,8 +2055,7 @@
                   <span class="focus-icon">📱</span>
                   <h4 class="focus-title">Android Application Engineering</h4>
                 </div>
-                <p class="focus-desc">Developing Android applications while building hands-on experience across mobile
-                  interfaces, application logic, and API integrations.</p>
+                <p class="focus-desc">Developing Android apps, from interface design to API integration.</p>
               </div>
 
               <div class="focus-card">
@@ -2443,8 +2063,7 @@
                   <span class="focus-icon">🧠</span>
                   <h4 class="focus-title">Open-Source AI Models & Tools</h4>
                 </div>
-                <p class="focus-desc">Exploring open-source AI models and tools to understand their capabilities,
-                  deployment requirements, and real-world applications.</p>
+                <p class="focus-desc">Exploring open-source models and their practical applications.</p>
               </div>
 
               <div class="focus-card">
@@ -2452,8 +2071,7 @@
                   <span class="focus-icon">🌐</span>
                   <h4 class="focus-title">Ecosystem & Community Innovation</h4>
                 </div>
-                <p class="focus-desc">Following and contributing to the open-source AI ecosystem with a keen interest in
-                  community-driven innovation and accessible technology.</p>
+                <p class="focus-desc">Following community-led projects and accessible technology.</p>
               </div>
             </div>
           </div>
@@ -2465,32 +2083,10 @@
     <!-- PROJECT SHOWCASE -->
     <section id="showcase">
       <div class="section-header" style="margin-bottom: 3.5rem;">
-        <h2 class="section-title">Please check out the apps <span class="no-break">I’ve worked on!&nbsp;🚀</span></h2>
+        <h2 class="section-title">Selected Projects</h2>
         <p class="section-desc">
-          Take them for a spin, tap through the interactive screens, or grab an APK to test drive what I’ve been cooking
-          <span class="no-break">up!&nbsp;✨</span>
+          A selection of Android apps and web projects I’ve designed and built.
         </p>
-      </div>
-
-      
-      <!-- CATEGORY SEGREGATION NAV / FILTER -->
-      <div class="cat-nav-wrapper">
-        <div class="category-nav-bar" role="tablist" aria-label="App Categories">
-          <button class="cat-nav-btn active" onclick="filterCategory('all', this)" id="btn-cat-all" role="tab" aria-selected="true">
-            <span>All Projects</span>
-            <span class="cat-nav-count">6</span>
-          </button>
-          <button class="cat-nav-btn" onclick="filterCategory('ai', this)" id="btn-cat-ai" role="tab" aria-selected="false">
-            <span class="cat-nav-dot dot-ai"></span>
-            <span>1. AI Apps</span>
-            <span class="cat-nav-count">4</span>
-          </button>
-          <button class="cat-nav-btn" onclick="filterCategory('custom', this)" id="btn-cat-custom" role="tab" aria-selected="false">
-            <span class="cat-nav-dot dot-custom"></span>
-            <span>2. Custom Apps</span>
-            <span class="cat-nav-count">2 Projects</span>
-          </button>
-        </div>
       </div>
 
       <!-- ====================================================================
@@ -2498,9 +2094,9 @@
            ==================================================================== -->
       <div class="category-group-wrap" id="section-ai-apps-wrap">
         <div class="category-section-header">
-          <h3 class="category-heading">1. AI Applications</h3>
+          <h3 class="category-heading">Android Apps</h3>
           <p class="category-subtitle">
-            Native Android applications engineered with on-device LLM reasoning, procedural crime simulations, zero-asset PCM audio synthesis, and zero-hallucination geospatial history engines.
+            Native Android projects spanning creative tools, audio, games, and location-based storytelling.
           </p>
         </div>
 
@@ -3126,9 +2722,9 @@
            ==================================================================== -->
       <div class="category-group-wrap" id="section-custom-apps-wrap">
         <div class="category-section-header">
-          <h3 class="category-heading">2. Custom Apps</h3>
+          <h3 class="category-heading">Web Projects</h3>
           <p class="category-subtitle">
-            Bespoke cross-platform solutions combining production-ready, cloud-hosted web applications with native Android companion builds for synchronized operational management.
+            Web platforms for factory operations and a marketplace for handmade goods.
           </p>
         </div>
 
@@ -3140,12 +2736,7 @@
               <div class="app-header-row">
                 <div class="app-identity">
                   <div class="app-icon-box" style="border-color: #059669; background: #022b22;"><img src="Nutriflow/Logo.png" alt="NutriFlow Logo"></div>
-                  <div>
-                    <div style="display:flex; align-items:center; gap:0.5rem; flex-wrap:wrap;">
-                      <h3 class="app-name">NutriFlow</h3>
-                      <span class="platform-badge-pill" style="background:#ecfdf5; color:#065f46; border-color:#a7f3d0;">Webapp + Android APK</span>
-                    </div>
-                  </div>
+                  <h3 class="app-name">NutriFlow</h3>
                 </div>
                 <div class="app-actions">
                   <a href="https://factorymanage.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn btn-dark"
@@ -3290,12 +2881,7 @@
                   <div class="app-icon-box" style="border-color:#d6a756;background:#fffaf0;">
                     <img src="TraditionalFinds/Logo.jpg" alt="Traditional Finds Logo">
                   </div>
-                  <div>
-                    <div style="display:flex; align-items:center; gap:0.5rem; flex-wrap:wrap;">
-                      <h3 class="app-name">Traditional Finds</h3>
-                      <span class="platform-badge-pill" style="background:#fff7ed;color:#9a3412;border-color:#fed7aa;">Web Marketplace</span>
-                    </div>
-                  </div>
+                  <h3 class="app-name">Traditional Finds</h3>
                 </div>
                 <div class="app-actions">
                   <a href="https://trustworthysoftech.info/traditionalfinds/" target="_blank" rel="noopener noreferrer" class="btn btn-dark"
@@ -3518,7 +3104,7 @@
         <!-- Meta / Info Panel -->
         <div class="modal-info-panel">
           <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.75rem;">
-            <span class="badge badge-primary" id="modal-app-tag">App Preview</span>
+            <span class="modal-app-tag" id="modal-app-tag">App Preview</span>
             <span class="modal-screen-counter" id="modal-screen-counter">1 of 5</span>
           </div>
 
@@ -3619,51 +3205,7 @@
 
   <!-- JAVASCRIPT -->
   <script>
-        // 0. Category Filter & Segregation Navigation
-    function filterCategory(cat, btn) {
-      document.querySelectorAll('.cat-nav-btn').forEach(b => {
-        b.classList.remove('active');
-        b.setAttribute('aria-selected', 'false');
-      });
-      if (btn) {
-        btn.classList.add('active');
-        btn.setAttribute('aria-selected', 'true');
-      }
-
-      const aiWrap = document.getElementById('section-ai-apps-wrap');
-      const customWrap = document.getElementById('section-custom-apps-wrap');
-
-      if (cat === 'all') {
-        if (aiWrap) {
-          aiWrap.style.display = 'block';
-          aiWrap.style.opacity = '1';
-        }
-        if (customWrap) {
-          customWrap.style.display = 'block';
-          customWrap.style.opacity = '1';
-        }
-      } else if (cat === 'ai') {
-        if (aiWrap) {
-          aiWrap.style.display = 'block';
-          aiWrap.style.opacity = '1';
-          aiWrap.scrollIntoView({ behavior: 'smooth', block: 'start' });
-        }
-        if (customWrap) {
-          customWrap.style.display = 'none';
-        }
-      } else if (cat === 'custom') {
-        if (customWrap) {
-          customWrap.style.display = 'block';
-          customWrap.style.opacity = '1';
-          customWrap.scrollIntoView({ behavior: 'smooth', block: 'start' });
-        }
-        if (aiWrap) {
-          aiWrap.style.display = 'none';
-        }
-      }
-    }
-
-// 1. Lightbox Modal (Portrait Phone with Prev/Next Navigation)
+   // 1. Lightbox Modal (Portrait Phone with Prev/Next Navigation)
     const APP_SCREENS = {
       'pyaarai': [
         { src: 'Pyaarai/Screen 1.jpg', title: '1. Relationship Dashboard & AI Studio', label: 'AI Poetry Studio', caption: 'Real-time relationship pulse, days together tracker, and classical Devanagari Hindi & Urdu Shayari generator adhering to classical Qaafiya and Radeef meter.' },
